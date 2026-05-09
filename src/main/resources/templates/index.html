@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabio Vasconcellos | Portfólio</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script th:src="@{/js/script.js}" defer></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <h1>FV</h1>
+    <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-left">
+        <img th:src="@{/assets/minha-foto.jpg}" alt="Foto de Fabio Vasconcellos">
+    </div>
+
+    <div class="hero-center">
+        <h2>Fabio Vasconcellos</h2>
+        <p>Graduando em Sistemas de Informação</p>
+        <p>AWS & Oracle Certified</p>
+        <a href="#projetos" class="btn">Ver Projetos</a>
+    </div>
+
+    <div class="hero-right" id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>
+            Estudante de Sistemas de Informação com foco em Cloud Computing,
+            Infraestrutura e Automação. Possuo certificações AWS e Oracle
+            e busco constantemente evolução técnica voltada para ambientes
+            corporativos e soluções escaláveis.
+        </p>
+    </div>
+</header>
+
+<main>
+    <section id="projetos" class="section">
+        <h2>Projetos</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>MACHINE LEARNING</h3>
+                <p>Regressão Logística com o Dataset Iris.</p>
+                <a href="https://github.com/FabioHPvasconcellos/AI-Studies-" target="_blank">
+                    Ver no GitHub
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CLOUD PROJECT</h3>
+                <p>Provisionamento de Instância Compute com VCN e Subnet na Oracle Cloud (OCI)</p>
+                <a href="https://github.com/FabioHPvasconcellos/cloud-infrastructure-projects" target="_blank">
+                    Ver no GitHub
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CRUD STORE</h3>
+                <p>CRUD completo, utilizando uma arquitetura moderna de microserviços e persistência de dados real.</p>
+                <a href="https://github.com/FabioHPvasconcellos/loja-crud-atividade" target="_blank">
+                    Ver no GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section contato">
+        <h2>Contato</h2>
+
+        <div class="social">
+            <a href="https://github.com/FabioHPvasconcellos" target="_blank">
+                GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/fabio-vasconcellos-99423a268/" target="_blank">
+                Linkedin
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    Desenvolvido por Fabio Vasconcellos
+</footer>
+
+</body>
+</html>
